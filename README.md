@@ -1,11 +1,15 @@
-Hi, I’m Sh4dow_C0der 👋
+# Hi, I’m Sh4dow_C0der
 
-I build productivity tools, apps, and web solutions with a focus on AI-powered efficiency.
+I build practical apps and tools, with a focus on thoughtful product design and useful automation.
 
-💻 Tech Stack: Python, PySide, Tauri, SQLite, APIs, AI integration
+## Currently building
 
-🚀 Current Project: FocusGuard – a context-aware focus & productivity assistant
+**NeverOut** — inventory risk software for Shopify apparel brands. I’m working on helping merchants spot stockout risk earlier and act before key products run out.
 
-🎯 Goals: Build practical, high-impact apps and tools
+## Technologies I work with
 
-📈 Learning: Full-stack development, AI integration, automation
+TypeScript · Next.js · React · Python · Tauri · SQLite · APIs
+
+## Learning
+
+Full-stack engineering, application security, and building reliable products with AI-assisted development.
