@@ -1,15 +1,12 @@
-# Hi, I’m Sh4dow_C0der
+## Hi, I’m Sh4d0w_C0der
 
-I build practical apps and tools, with a focus on thoughtful product design and useful automation.
+I build practical SaaS products and automation tools focused on clean product design and measurable business outcomes.
 
-## Currently building
+### Currently building
+**NeverOut** — Inventory forecasting and stockout risk software for Shopify apparel brands. Helping merchants spot low-stock risk early and reorder before bestsellers run out.
 
-**NeverOut** — inventory risk software for Shopify apparel brands. I’m working on helping merchants spot stockout risk earlier and act before key products run out.
+### Stack
+`TypeScript` · `Next.js` · `React` · `Prisma` · `PostgreSQL` · `Tailwind CSS` · `Python`
 
-## Technologies I work with
-
-TypeScript · Next.js · React · Python · Tauri · SQLite · APIs
-
-## Learning
-
-Full-stack engineering, application security, and building reliable products with AI-assisted development.
+### Focus
+Full-stack SaaS architecture, e-commerce data pipelines, and shipping reliable software fast.
